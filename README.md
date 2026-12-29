@@ -42,9 +42,7 @@ Calculator/
 3. Open `index.html` in your browser.
 4. Start calculating!
 
-## 🌐 Live Demo
 
-[View Live Demo](YOUR_LIVE_DEMO_LINK)
 
 ## 👩‍💻 Author
 
