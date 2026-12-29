@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff4f8">
+<meta name="description" content="A candy-colored calculator for everyday maths.">
+<title>Sugar &amp; Sum · Pastel Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="strawberry">
+<div class="ambient" aria-hidden="true"><span>✿</span><span>♡</span><span>✧</span><span>✿</span><span>♡</span></div>
+<header><div class="brand"><span class="logo" aria-hidden="true">✿</span> sugar<span class="amp">&</span>sum</div><div class="theme-switch" aria-label="Calculator color theme"><button class="swatch strawberry" data-theme="strawberry" aria-label="Strawberry pink" aria-pressed="true" title="Strawberry pink"></button><button class="swatch lavender" data-theme="lavender" aria-label="Lavender" aria-pressed="false" title="Lavender"></button><button class="swatch matcha" data-theme="matcha" aria-label="Matcha mint" aria-pressed="false" title="Matcha mint"></button></div></header>
+<main>
+<section class="intro"><div class="little-bow" aria-hidden="true"><i></i><b></b><i></i></div><h1>Little <em>calculator</em></h1><p>Make every calculation a little sweeter.</p></section>
+<div class="desk">
+<section class="calculator" aria-label="Calculator">
+<div class="calc-top"><span class="calc-label">MY LITTLE CALC</span><span class="charm" aria-hidden="true">♡ ✧</span></div>
+<div class="display" aria-live="polite" aria-atomic="true"><div id="expression" class="expression">Ready to calculate ♡</div><div id="result" class="result">0</div></div>
+<div class="keys">
+<button class="key utility" data-key="clear" aria-label="Clear all">AC</button>
+<button class="key utility" data-key="backspace" aria-label="Delete last digit">⌫</button>
+<button class="key utility" data-key="%" aria-label="Percentage">%</button>
+<button class="key operator" data-key="/" aria-label="Divide">÷</button>
+<button class="key number" data-key="7">7</button><button class="key number" data-key="8">8</button><button class="key number" data-key="9">9</button><button class="key operator" data-key="*" aria-label="Multiply">×</button>
+<button class="key number" data-key="4">4</button><button class="key number" data-key="5">5</button><button class="key number" data-key="6">6</button><button class="key operator" data-key="-" aria-label="Subtract">−</button>
+<button class="key number" data-key="1">1</button><button class="key number" data-key="2">2</button><button class="key number" data-key="3">3</button><button class="key operator" data-key="+" aria-label="Add">+</button>
+<button class="key number sign" data-key="sign" aria-label="Toggle positive or negative">+/−</button><button class="key number" data-key="0">0</button><button class="key number" data-key="." aria-label="Decimal point">.</button><button class="key equals" data-key="=" aria-label="Calculate">= <span aria-hidden="true">♡</span></button>
+</div>
+<div class="calc-bottom"><span aria-hidden="true">✧</span><span>Use the keys or your keyboard</span><span aria-hidden="true">✧</span></div>
+</section>
+<aside class="history">
+<div class="history-header"><div><span class="history-icon" aria-hidden="true">♡</span><h2>Recent sums</h2></div><button id="clear-history" aria-label="Clear calculation history" title="Clear history">Clear</button></div>
+<div id="history-list" class="history-list"><div class="empty"><span aria-hidden="true">✿</span><p>Your calculations will bloom here.</p></div></div>
+<div class="memo"><span class="memo-tape"></span><div class="memo-flower" aria-hidden="true">✿</div><p>Take it one<br>number at a time.</p><span class="memo-heart" aria-hidden="true">♡</span></div>
+</aside>
+</div>
+</main>
+<footer>Made for small sums & little moments <span>♡</span></footer>
+<div id="sparkles" aria-hidden="true"></div>
+<script src="script.js"></script>
+</body>
+</html>
